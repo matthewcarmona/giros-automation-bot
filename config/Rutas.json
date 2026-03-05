@@ -1,0 +1,77 @@
+[   
+    {
+        "title": "ReportesMGE",
+        "path": [
+            "Reportes",
+            "Migiro",
+            "Giros Enviados Consolidados"
+        ],
+        "dates": [
+            "fec_creacionDesde"
+        ],
+        "origins": [
+            "movimiento$3"
+        ],
+        "formats": [
+            "rFormato$0",
+            "rTipoReporte$1"
+        ],
+        "button": "btnGenerar",
+        "report_name": "reporteGirosEnviadosEstados"
+    },
+    {
+        "title": "ReportesMGP",
+        "path": [
+            "Reportes",
+            "Migiro",
+            "Giros Pagados"
+        ],
+        "dates": [
+            "fecha_pagoDesde"
+        ],
+        "origins": [
+            "movimiento$3"
+        ],
+        "formats": [
+            "rFormato$0"
+        ],
+        "button": "btnGenerar",
+        "report_name": "reporteGirosPagados"
+    },
+    {
+        "title": "ReportesMGA",
+        "path": [
+            "Reportes",
+            "Migiro",
+            "Giros Anulados"
+        ],
+        "dates": [
+            "fec_anulacionDesde",
+            "fec_anulacionHasta"
+        ],
+        "origins": [
+            "movimiento$3"
+        ],
+        "formats": [
+            "rFormato$0"
+        ],
+        "button": "btnGenerar",
+        "report_name": "reporteGirosAnulados"
+    },
+    {
+        "title": "ReportesMCG",
+        "path": [
+            "Reportes",
+            "Migiro",
+            "Reporte conciliacion de Giros"
+        ],
+        "dates": [
+            "dFecha"
+        ],
+        "formats": [
+            "rFormato$2"
+        ],
+        "button": "btnGenerar",
+        "report_name": "reporteConciliacionGiros"
+    }
+]

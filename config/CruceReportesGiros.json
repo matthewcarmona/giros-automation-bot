@@ -1,0 +1,50 @@
+{
+  "project": {
+    "profile": {
+      "name": "CruceReportesGiros",
+      "description": ""
+    },
+    "vars": [
+      {
+        "name": "Conecto",
+        "data": "True",
+        "type": "string"
+      },
+      {
+        "name": "Asunto",
+        "data": "Informacion transaccional Giros - Empresa",
+        "type": "string"
+      },
+      {
+        "name": "Fecha",
+        "data": "01-01-2024",
+        "type": "string"
+      },
+      {
+        "name": "Correo",
+        "data": "0000",
+        "type": "string"
+      },
+      {
+        "name": "Hora",
+        "data": "2 Pm",
+        "type": "string"
+      },
+      {
+        "name": "DirReportes",
+        "data": "./Auto Reportes Giros/Archivos Cruce Sured",
+        "type": "string"
+      },
+      {
+        "name": "FileCruce",
+        "data": "['Cruce 2 Pm.xls']",
+        "type": "string"
+      },
+      {
+        "name": "PathCruce",
+        "data": "./Auto Reportes Giros/Archivos Cruce Sured/Cruce 2 Pm.xls",
+        "type": "string"
+      }
+    ]
+  }
+}

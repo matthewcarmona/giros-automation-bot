@@ -1,0 +1,47 @@
+{
+  "project": {
+    "profile": {
+      "name": "cuadre",
+      "description": "Robot for process Cuadre-Empresa"
+    },
+    "commands": [
+      {
+        "father": "execPython",
+        "command": "robot.py",
+        "description": "Ejecución principal del robot"
+      }
+    ],
+    "vars": [
+      {
+        "name": "workfolder_path",
+        "data": "./",
+        "type": "string"
+      },
+      {
+        "name": "credentials",
+        "data": "{'url': 'https://demo-url.com', 'username': 'USER_DEMO', 'password': 'PASSWORD_DEMO'}",
+        "type": "string"
+      },
+      {
+        "name": "smtp_server",
+        "data": "smtp.office365.com",
+        "type": "string"
+      },
+      {
+        "name": "smtp_username",
+        "data": "demo@email.com",
+        "type": "string"
+      },
+      {
+        "name": "smtp_password",
+        "data": "PASSWORD_DEMO",
+        "type": "string"
+      },
+      {
+        "name": "smtp_port",
+        "data": "587",
+        "type": "string"
+      }
+    ]
+  }
+}

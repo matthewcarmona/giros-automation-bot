@@ -1,0 +1,31 @@
+# PYTHON
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VIRTUAL ENV
+venv/
+.env/
+
+# REPORTES DESCARGADOS
+reports/
+*.xls
+*.xlsx
+*.csv
+*.zip
+
+# LOGS
+log.txt
+*.log
+
+# CONFIGURACIONES LOCALES
+robot/credentialsejemplo.json
+config.json
+
+# SISTEMA
+.DS_Store
+Thumbs.db
+
+# SELENIUM
+chromedriver.exe
