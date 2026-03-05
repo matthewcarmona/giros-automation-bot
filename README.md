@@ -1,58 +1,58 @@
-# Automatización de Reportes - Giros
+# Giros Reports Automation Bot
 
-## Descripción
+## Description
 
-Proyecto desarrollado en Python para automatizar la descarga,
-procesamiento y envío automático de reportes desde un sistema
-corporativo interno mediante Selenium y SMTP.
+Python automation bot developed to download, process and automatically send financial transaction reports from an internal corporate system.
 
-El flujo del robot incluye:
+The automation workflow includes:
 
-1. Login automático al sistema interno.
-2. Generación y descarga de reportes.
-3. Validación de archivos descargados.
-4. Envío automático por correo electrónico.
+- Automated login into the internal system
+- Generation and download of reports
+- Validation and organization of downloaded files
+- Automated email delivery of processed reports
 
-⚠ Este proyecto no es ejecutable fuera del entorno corporativo,
-ya que depende de sistemas internos y red privada.
+⚠ This project cannot be executed outside the corporate environment because it depends on internal systems and private network access.
 
 ---
 
-## Tecnologías utilizadas
+## Technologies Used
 
-- Python 3.x
+- Python 3
 - Selenium WebDriver
 - SMTP (Office365)
-- JSON para configuración dinámica
+- JSON configuration files
 
 ---
 
-## Estructura del Proyecto
+## Project Structure
 
-Auto Reportes Giros/
-Archivos TXT utilizados como parámetros dinámicos.
+Auto Reportes Giros/  
+TXT files used as dynamic parameters for the automation process.
 
-config/
-Archivos JSON con configuración de rutas y reportes.
+config/  
+JSON configuration files containing report names, paths and automation settings.
 
-modules/
-Bloques principales de automatización (Bloque1 a Bloque8).
+modules/  
+Main automation blocks (Bloque1 to Bloque8) responsible for report generation and download.
 
-src/
-Módulos auxiliares: validaciones, envío de correo y utilidades.
+src/  
+Auxiliary modules for validations, email sending and utilities.
 
-robot.py
-Script principal de automatización Selenium.
-
----
-
-## Seguridad
-
-Las credenciales no deben almacenarse en el repositorio.
-El archivo `.gitignore` evita subir archivos sensibles.
+robot.py  
+Main Selenium automation script that orchestrates the process.
 
 ---
 
-## Autor
+## Security
 
-Proyecto desarrollado para automatización interna corporativa.
+Sensitive credentials are not included in this repository.
+
+The `.gitignore` file prevents uploading configuration files that may contain private data such as credentials or internal paths.
+
+---
+
+## Author
+
+Developed by **Matthew Carmona**
+
+Automation developer focused on process automation, scripting and operational efficiency using Python.
